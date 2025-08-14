@@ -1,0 +1,19 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+table {
+    width: 500px;
+    height: 300px;
+    border-collapse: collapse;
+    margin: 100px auto;
+    border: 1px solid black;
+}
+
+th, td {
+    border: 2px solid black;
+    text-align: center;
+    padding: 10px;
+}
